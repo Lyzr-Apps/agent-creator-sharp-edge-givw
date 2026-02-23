@@ -1,0 +1,45 @@
+{
+  "agent_name": "Agent Architect Agent",
+  "agent_id": "699bc500cdfd71b8f1835e70",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_file_output": true,
+  "has_module_outputs": true,
+  "schema": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "AgentArchitectResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "agent_name": { "type": "string" },
+          "description": { "type": "string" },
+          "system_instructions": { "type": "string" },
+          "model": { "type": "string" },
+          "provider": { "type": "string" },
+          "tools": { "type": "array", "items": { "type": "string" } },
+          "temperature": { "type": "number" },
+          "top_p": { "type": "number" },
+          "knowledge_base_required": { "type": "boolean" },
+          "knowledge_base_description": { "type": "string" },
+          "deployment_notes": { "type": "string" }
+        },
+        "required": [
+          "agent_name",
+          "description",
+          "system_instructions",
+          "model",
+          "provider",
+          "tools",
+          "temperature",
+          "top_p",
+          "knowledge_base_required",
+          "knowledge_base_description",
+          "deployment_notes"
+        ],
+        "additionalProperties": false
+      }
+    }
+  }
+}

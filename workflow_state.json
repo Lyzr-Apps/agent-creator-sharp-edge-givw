@@ -1,0 +1,14 @@
+{
+  "agents": {
+    "agent_architect": {
+      "agent_id": "699bc500cdfd71b8f1835e70",
+      "name": "Agent Architect Agent",
+      "has_file_output": true
+    },
+    "app_generator": {
+      "agent_id": "699bc50157af57affd32acf6",
+      "name": "App Generator Agent",
+      "has_file_output": true
+    }
+  }
+}

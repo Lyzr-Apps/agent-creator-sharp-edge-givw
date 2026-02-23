@@ -1,0 +1,52 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Request",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "agent_architect",
+      "type": "Agent",
+      "label": "Agent Architect Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "app_generator",
+      "type": "Agent",
+      "label": "App Generator Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_agent",
+      "type": "Output",
+      "label": "Agent Config Output",
+      "nodeCategory": "end"
+    },
+    {
+      "id": "output_app",
+      "type": "Output",
+      "label": "App Code Output",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "agent_architect"
+    },
+    {
+      "source": "input_node",
+      "target": "app_generator"
+    },
+    {
+      "source": "agent_architect",
+      "target": "output_agent"
+    },
+    {
+      "source": "app_generator",
+      "target": "output_app"
+    }
+  ]
+}

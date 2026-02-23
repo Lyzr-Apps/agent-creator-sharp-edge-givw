@@ -1,0 +1,99 @@
+{
+  "agent_name": "App Generator Agent",
+  "agent_id": "699bc50157af57affd32acf6",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_file_output": true,
+  "has_module_outputs": true,
+  "schema": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "AppGeneratorResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "app_name": { "type": "string" },
+          "description": { "type": "string" },
+          "tech_stack": {
+            "type": "object",
+            "properties": {
+              "frontend": { "type": "string" },
+              "backend": { "type": "string" },
+              "database": { "type": "string" },
+              "styling": { "type": "string" }
+            },
+            "required": ["frontend", "backend", "database", "styling"],
+            "additionalProperties": false
+          },
+          "frontend_files": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "path": { "type": "string" },
+                "code": { "type": "string" },
+                "description": { "type": "string" }
+              },
+              "required": ["path", "code", "description"],
+              "additionalProperties": false
+            }
+          },
+          "backend_files": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "path": { "type": "string" },
+                "code": { "type": "string" },
+                "description": { "type": "string" }
+              },
+              "required": ["path", "code", "description"],
+              "additionalProperties": false
+            }
+          },
+          "database_files": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "path": { "type": "string" },
+                "code": { "type": "string" },
+                "description": { "type": "string" }
+              },
+              "required": ["path", "code", "description"],
+              "additionalProperties": false
+            }
+          },
+          "agent_config_files": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "path": { "type": "string" },
+                "code": { "type": "string" },
+                "description": { "type": "string" }
+              },
+              "required": ["path", "code", "description"],
+              "additionalProperties": false
+            }
+          },
+          "setup_instructions": { "type": "string" },
+          "deployment_notes": { "type": "string" }
+        },
+        "required": [
+          "app_name",
+          "description",
+          "tech_stack",
+          "frontend_files",
+          "backend_files",
+          "database_files",
+          "agent_config_files",
+          "setup_instructions",
+          "deployment_notes"
+        ],
+        "additionalProperties": false
+      }
+    }
+  }
+}

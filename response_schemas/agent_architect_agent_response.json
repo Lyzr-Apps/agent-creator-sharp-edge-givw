@@ -1,0 +1,46 @@
+{
+  "agent_name": "Agent Architect Agent",
+  "agent_id": "699bc500cdfd71b8f1835e70",
+  "description": "Takes natural language descriptions of desired agents and generates complete agent configurations including name, system instructions, model selection, tool requirements, temperature settings, and knowledge base needs. Supports both template-based quick builds and fully custom specifications. Outputs structured JSON config.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "agent_name": "string",
+    "description": "string",
+    "system_instructions": "string",
+    "model": "string",
+    "provider": "string",
+    "tools": [
+      "string"
+    ],
+    "temperature": "number",
+    "top_p": "number",
+    "knowledge_base_required": "boolean",
+    "knowledge_base_description": "string",
+    "deployment_notes": "string"
+  },
+  "example_response": {
+    "agent_name": "sample string",
+    "description": "sample string",
+    "system_instructions": "sample string",
+    "model": "sample string",
+    "provider": "sample string",
+    "tools": [
+      "sample string"
+    ],
+    "temperature": 0,
+    "top_p": 0,
+    "knowledge_base_required": false,
+    "knowledge_base_description": "sample string",
+    "deployment_notes": "sample string"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}
